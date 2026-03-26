@@ -1,0 +1,29 @@
+{
+  "name": "i-dedova-plugins",
+  "description": "Claude Code plugins by i-dedova — transcript tools, research automation",
+  "owner": {
+    "name": "i-dedova"
+  },
+  "plugins": [
+    {
+      "name": "recall",
+      "description": "Search, extract, and recall data from Claude Code session transcripts",
+      "category": "productivity",
+      "source": {
+        "source": "github",
+        "repo": "i-dedova/recall-plugin"
+      },
+      "homepage": "https://github.com/i-dedova/recall-plugin"
+    },
+    {
+      "name": "perplexity-research",
+      "description": "Deep research via Perplexity using Playwright CLI automation",
+      "category": "productivity",
+      "source": {
+        "source": "github",
+        "repo": "i-dedova/perplexity-research-plugin"
+      },
+      "homepage": "https://github.com/i-dedova/perplexity-research-plugin"
+    }
+  ]
+}
